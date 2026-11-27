@@ -1,0 +1,5 @@
+{
+  "name": "sakoocloud/example-php",
+  "description": "A minimal PHP app for SakooCloud.",
+  "require": { "php": "^8.4" }
+}
